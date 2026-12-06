@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Inscrição - Trilhas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="validacao.js"></script>
+</head>
+
+<body>
+    <div class="corpo">
+        <div class="lateral1">
+            <h1>Formulário de inscrição</h1>
+            <p class="descricao">Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+
+            <form id="formulario" novalidate>
+                <h2>Informações do participante</h2>
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" autocomplete="name" required>
+                    <span class="mensagem-erro" id="erroNome" role="alert" hidden>Informe seu nome completo (mínimo de 3 caracteres).</span>
+                </div>
+
+                <div class="campo">
+                    <label for="nascimento">Data de nascimento</label>
+                    <input type="text" id="nascimento" name="nascimento"
+                           placeholder="DD/MM/AAAA" inputmode="numeric"
+                           maxlength="10" autocomplete="bday" required>
+                    <span class="mensagem-erro" id="erroNascimento" role="alert" hidden>Informe uma data válida e que não seja futura, no formato DD/MM/AAAA.</span>
+                </div>
+
+                <div class="campo">
+                    <label for="cpf">CPF</label>
+                    <input type="text" id="cpf" name="cpf"
+                           placeholder="000.000.000-00" inputmode="numeric"
+                           maxlength="14" autocomplete="off" required>
+                    <span class="mensagem-erro" id="erroCPF" role="alert" hidden>Informe um CPF válido.</span>
+                </div>
+
+                <div class="campo">
+                    <label for="sexo">Sexo</label>
+                    <select id="sexo" name="sexo" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="feminino">Feminino</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="outro">Outro</option>
+                        <option value="nao-informar">Prefiro não informar</option>
+                    </select>
+                    <span class="mensagem-erro" id="erroSexo" role="alert" hidden>Selecione uma opção.</span>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email">
+                    <span class="mensagem-erro" id="erroEmail" role="alert" hidden>Insira um e-mail válido.</span>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone"
+                           placeholder="(99) 99999-9999" inputmode="tel"
+                           autocomplete="tel">
+                    <span class="mensagem-erro" id="erroTelefone" role="alert" hidden>Insira um telefone válido com DDD.</span>
+                </div>
+
+                <div class="termos">
+                    <input type="checkbox" id="termos" name="termos" required>
+                    <label for="termos">
+                        Declaro que li e concordo com os
+                        <a href="#">Termos e Condições</a> e com a
+                        <a href="#">Política de Privacidade</a>.
+                    </label>
+                    <span class="mensagem-erro" id="erroTermos" role="alert" hidden>É necessário aceitar os termos para continuar.</span>
+                </div>
+
+                <div class="botoes">
+                    <button type="reset" class="cancelar">Cancelar</button>
+                    <button type="submit" class="inscrever">Fazer inscrição</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="lateral2">
+            <br><br>
+            <img src="ico/Ilustration.png" width="450" height="450"
+                 alt="Ilustração de uma pessoa com um laptop">
+            <br><br>
+            <img src="ico/logo-trilhas-inova.png" alt="Logo do Programa Trilhas">
+        </div>
+    </div>
+</body>
+</html>
